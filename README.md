@@ -24,7 +24,7 @@ Schreib uns direkt per DM an [@Uffbasse_bot](https://t.me/Uffbasse_bot) – wir 
 
 ## ℹ️ Inoffiziell
 
-Dieses Projekt ist **inoffiziell** und steht in keiner Verbindung zu Deutsche Bahn, ÖBB, SBB oder Flix. Alle Angaben ohne Gewähr, Quelle der Live-Daten: Transitous/MOTIS (offene Echtzeitdaten). Maßgeblich sind immer die Angaben der Betreiber.
+Dieses Projekt ist **inoffiziell** und steht in keiner Verbindung zu Deutsche Bahn, ÖBB, SBB oder Flix. Alle Angaben ohne Gewähr, Quelle der Live-Daten: Transitous/MOTIS (offene Echtzeitdaten). Maßgeblich sind immer die Angaben der Betreiber: [Deutsche Bahn](https://www.bahn.de) · [ÖBB](https://www.oebb.at) · [SBB](https://www.sbb.ch) · [FlixBus](https://www.flixbus.de) · [FlixTrain](https://www.flixtrain.de)
 
 ---
 
